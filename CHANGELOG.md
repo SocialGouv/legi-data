@@ -1,3 +1,10 @@
+# [2.583.0](https://github.com/SocialGouv/legi-data/compare/v2.582.0...v2.583.0) (2026-12-03)
+
+
+### Features
+
+* **data:** 20261203_1719 update ([b93d2d4](https://github.com/SocialGouv/legi-data/commit/b93d2d4a31a10e0fd0c645fa8a754e4491151471))
+
 # [2.582.0](https://github.com/SocialGouv/legi-data/compare/v2.581.0...v2.582.0) (2026-11-28)
 
 
