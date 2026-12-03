@@ -5,8 +5,8 @@
     "id": "LEGITEXT000006072050",
     "intOrdre": 0,
     "title": "Code du travail",
-    "dateModif": "2026-11-28",
-    "dateDebutVersion": "2026-11-28",
+    "dateModif": "2026-12-03",
+    "dateDebutVersion": "2026-12-03",
     "dateFinVersion": "2026-12-26"
   },
   "type": "code",
@@ -196471,9 +196471,18 @@
                                 "articleVersions": [
                                   {
                                     "id": "LEGIARTI000048585377",
-                                    "etat": "VIGUEUR",
+                                    "etat": "ABROGE_DIFF",
                                     "version": "1.0",
                                     "dateDebut": 1704067200000,
+                                    "dateFin": 1798761600000,
+                                    "numero": null,
+                                    "ordre": null
+                                  },
+                                  {
+                                    "id": "LEGIARTI000055170953",
+                                    "etat": "VIGUEUR_DIFF",
+                                    "version": "2.0",
+                                    "dateDebut": 1798761600000,
                                     "dateFin": 32472144000000,
                                     "numero": null,
                                     "ordre": null
@@ -196482,9 +196491,9 @@
                                 "cid": "LEGIARTI000048585321",
                                 "dateDebut": 1704067200000,
                                 "dateDebutExtension": 32472144000000,
-                                "dateFin": 32472144000000,
+                                "dateFin": 1798761600000,
                                 "dateFinExtension": 32472144000000,
-                                "etat": "VIGUEUR",
+                                "etat": "ABROGE_DIFF",
                                 "id": "LEGIARTI000048585377",
                                 "intOrdre": 1073741823,
                                 "lienModifications": [
@@ -196614,9 +196623,18 @@
                                 "articleVersions": [
                                   {
                                     "id": "LEGIARTI000048585432",
-                                    "etat": "VIGUEUR",
+                                    "etat": "ABROGE_DIFF",
                                     "version": "1.0",
                                     "dateDebut": 1719792000000,
+                                    "dateFin": 1798761600000,
+                                    "numero": null,
+                                    "ordre": null
+                                  },
+                                  {
+                                    "id": "LEGIARTI000055170968",
+                                    "etat": "VIGUEUR_DIFF",
+                                    "version": "2.0",
+                                    "dateDebut": 1798761600000,
                                     "dateFin": 32472144000000,
                                     "numero": null,
                                     "ordre": null
@@ -196625,9 +196643,9 @@
                                 "cid": "LEGIARTI000048585329",
                                 "dateDebut": 1719792000000,
                                 "dateDebutExtension": 32472144000000,
-                                "dateFin": 32472144000000,
+                                "dateFin": 1798761600000,
                                 "dateFinExtension": 32472144000000,
-                                "etat": "VIGUEUR",
+                                "etat": "ABROGE_DIFF",
                                 "id": "LEGIARTI000048585432",
                                 "intOrdre": 1610612735,
                                 "lienModifications": [
@@ -196671,9 +196689,18 @@
                                 "articleVersions": [
                                   {
                                     "id": "LEGIARTI000048585448",
-                                    "etat": "VIGUEUR",
+                                    "etat": "ABROGE_DIFF",
                                     "version": "1.0",
                                     "dateDebut": 1704067200000,
+                                    "dateFin": 1798761600000,
+                                    "numero": null,
+                                    "ordre": null
+                                  },
+                                  {
+                                    "id": "LEGIARTI000055170977",
+                                    "etat": "VIGUEUR_DIFF",
+                                    "version": "2.0",
+                                    "dateDebut": 1798761600000,
                                     "dateFin": 32472144000000,
                                     "numero": null,
                                     "ordre": null
@@ -196682,9 +196709,9 @@
                                 "cid": "LEGIARTI000048585333",
                                 "dateDebut": 1704067200000,
                                 "dateDebutExtension": 32472144000000,
-                                "dateFin": 32472144000000,
+                                "dateFin": 1798761600000,
                                 "dateFinExtension": 32472144000000,
-                                "etat": "VIGUEUR",
+                                "etat": "ABROGE_DIFF",
                                 "id": "LEGIARTI000048585448",
                                 "intOrdre": 1073741823,
                                 "lienModifications": [
@@ -590369,41 +590396,50 @@
                                           },
                                           {
                                             "id": "LEGIARTI000055061649",
-                                            "etat": "VIGUEUR",
+                                            "etat": "MODIFIE",
                                             "version": "6.0",
                                             "dateDebut": 1793923200000,
+                                            "dateFin": 1796256000000,
+                                            "numero": null,
+                                            "ordre": null
+                                          },
+                                          {
+                                            "id": "LEGIARTI000055176704",
+                                            "etat": "VIGUEUR",
+                                            "version": "7.0",
+                                            "dateDebut": 1796256000000,
                                             "dateFin": 32472144000000,
                                             "numero": null,
                                             "ordre": null
                                           }
                                         ],
                                         "cid": "LEGIARTI000038036085",
-                                        "dateDebut": 1793923200000,
+                                        "dateDebut": 1796256000000,
                                         "dateDebutExtension": 32472144000000,
                                         "dateFin": 32472144000000,
                                         "dateFinExtension": 32472144000000,
                                         "etat": "VIGUEUR",
-                                        "id": "LEGIARTI000055061649",
+                                        "id": "LEGIARTI000055176704",
                                         "intOrdre": 1879048191,
                                         "lienModifications": [
                                           {
-                                            "textCid": "JORFTEXT000055057737",
-                                            "textTitle": "Décret n°2026-1027 du 4 novembre 2026 - art. 1",
+                                            "textCid": "JORFTEXT000055175139",
+                                            "textTitle": "Décret n°2026-1110 du 30 novembre 2026 - art. 1",
                                             "linkType": "MODIFIE",
                                             "linkOrientation": "cible",
                                             "articleNum": "1",
-                                            "articleId": "LEGIARTI000055059616",
+                                            "articleId": "LEGIARTI000055176039",
                                             "natureText": "DECRET",
-                                            "datePubliTexte": "2026-11-05",
-                                            "dateSignaTexte": "2026-11-04",
-                                            "dateDebutCible": "2026-11-06"
+                                            "datePubliTexte": "2026-12-02",
+                                            "dateSignaTexte": "2026-11-30",
+                                            "dateDebutCible": "2026-12-03"
                                           }
                                         ],
                                         "nota": "",
                                         "notaHtml": "",
                                         "num": "R6123-8",
-                                        "texte": "I. - Le conseil d'administration délibère sur : 1° La fixation d'un niveau maximal de prise en charge éligible à la péréquation inter-branche mentionnée au 1° de l'article L. 6123-5 ; 2° Le suivi et l'évaluation de la qualité des actions de formation mentionnés au 7° de l'article L. 6123-5 , notamment sur le référentiel national prévu par l'article L. 6316-3 ; 3° Les recommandations mentionnées au 10° de l'article L. 6123-5 conformément aux dispositions de l'article L. 6123-10 ; 4° Les actions mises en œuvre en application du 11° de l'article L. 6123-5 ; 5° La reconnaissance d'instances de labellisation prévues par l'article L. 6316-2 , sur le fondement du référentiel national mentionné à l'article L. 6316-3 ; 6° Le rapport annuel d'activité destiné au Parlement et au ministre chargé de la formation professionnelle continue, conformément aux dispositions de l'article L. 6123-11 ; 7° La convention triennale d'objectifs et de performance conclue avec l'Etat en application de l'article L. 6123-11 ; 8° L'affectation des excédents constatés auprès des opérateurs de compétences, des fonds d'assurance-formation de non-salariés, de l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 et des commissions paritaires interprofessionnelles régionales, dans le cadre d'une ou des sections financières mentionnées à l'article R. 6123-16 ; 9° Le budget initial de l'établissement et les budgets rectificatifs ; 10° Le bilan annuel, le compte de résultat, les principes de comptabilité analytique et les décisions relatives à la fixation, à l'affectation des résultats de l'exercice et à la constitution de réserves ; 11° La conclusion d'emprunts, dont le terme ne peut être supérieur à douze mois, à partir d'un seuil défini par le règlement du conseil ; 12° Les marchés et autres contrats comportant, de la part de l'établissement, un engagement financier dont la valeur excède un seuil défini par le règlement du conseil ou pris au titre du 4° et du 14° de l'article L. 6123-5 ; 13° L'acquisition ou l'aliénation des biens immobiliers ; 14° Le schéma pluriannuel de stratégie immobilière ; 15° Les actions en justice et transactions supérieures à un montant fixé par le règlement intérieur du conseil ; 16° Le schéma directeur des systèmes d'information ; 17° La désignation des commissaires aux comptes ; 18° L'octroi d'avances à des organismes ou sociétés ayant pour objet de contribuer à l'exécution des missions de l'établissement ; 19° La participation à un groupement d'intérêt public ou à toute autre forme de groupement public ou privé ; 20° Le règlement du conseil d'administration, les règlements intérieurs de la commission en charge de la certification professionnelle prévue à l'article L. 6113-6 et de la commission mentionnée à l'article L. 6123-7-1, et la charte déontologique applicable aux membres du conseil d'administration, des commissions mentionnées aux articles L. 6113-6 et L. 6123-7-1 et des commissions spécialisées mentionnées au 21° du présent I, ainsi qu'au personnel de l'établissement ; 21° La création de commissions spécialisées au sein de l'établissement et leurs règlements intérieurs. II. - Le conseil d'administration est tenu informé : 1° Des travaux des commissions et des instances créées au sein de l'établissement ; 2° Des signalements de dysfonctionnements mentionnés au 12° de l'article L. 6123-5 ; 3° De la consolidation, de l'animation et de la publicité des travaux des observatoires prospectifs des métiers et des qualifications au titre du 13° de l'article L. 6123-5 ; 4° Des comptes rendus annuels d'exécution du projet d'établissement et de la convention triennale d'objectifs et de performance ; 5° Des conditions générales d'organisation et de fonctionnement de l'établissement, notamment les conditions générales d'emploi et de rémunération des personnels ; 6° Des emprunts, dont le terme ne peut être supérieur à douze mois, d'un montant inférieur au seuil mentionné au 11° du I ; 7° Du plan pluriannuel d'action achats et des marchés et autres contrats non couverts autres que ceux mentionnés au 12° du I ; 8° Des baux et locations d'immeubles ; 9° De l'état d'avancement du schéma pluriannuel de stratégie immobilière, du schéma directeur des systèmes d'information et du plan d'actions achats ;",
-                                        "texteHtml": "<p>I. - Le conseil d'administration délibère sur :</p><p>1° La fixation d'un niveau maximal de prise en charge éligible à la péréquation inter-branche mentionnée au 1° de l'article L. 6123-5 ;</p><p>2° Le suivi et l'évaluation de la qualité des actions de formation mentionnés au 7° de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000021340266&dateTexte=&categorieLien=cid\">L. 6123-5</a>, notamment sur le référentiel national prévu par l'article L. 6316-3 ;</p><p>3° Les recommandations mentionnées au 10° de l'article L. 6123-5 conformément aux dispositions de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374843&dateTexte=&categorieLien=cid\">L. 6123-10 </a>;</p><p>4° Les actions mises en œuvre en application du 11° de l'article L. 6123-5 ;</p><p>5° La reconnaissance d'instances de labellisation prévues par l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037371631&dateTexte=&categorieLien=cid\">L. 6316-2</a>, sur le fondement du référentiel national mentionné à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037371633&dateTexte=&categorieLien=cid\">L. 6316-3 </a>;</p><p>6° Le rapport annuel d'activité destiné au Parlement et au ministre chargé de la formation professionnelle continue, conformément aux dispositions de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374845&dateTexte=&categorieLien=cid\">L. 6123-11 </a>;</p><p>7° La convention triennale d'objectifs et de performance conclue avec l'Etat en application de l'article L. 6123-11 ;</p><p>8° L'affectation des excédents constatés auprès des opérateurs de compétences, des fonds d'assurance-formation de non-salariés, de l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1 et des commissions paritaires interprofessionnelles régionales, dans le cadre d'une ou des sections financières mentionnées à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000055061672&dateTexte=&categorieLien=id\" title=\"Code du travail - art. R6123-16 (VT)\">R. 6123-16 </a>;</p><p>9° Le budget initial de l'établissement et les budgets rectificatifs ;</p><p>10° Le bilan annuel, le compte de résultat, les principes de comptabilité analytique et les décisions relatives à la fixation, à l'affectation des résultats de l'exercice et à la constitution de réserves ;</p><p>11° La conclusion d'emprunts, dont le terme ne peut être supérieur à douze mois, à partir d'un seuil défini par le règlement du conseil ;</p><p>12° Les marchés et autres contrats comportant, de la part de l'établissement, un engagement financier dont la valeur excède un seuil défini par le règlement du conseil ou pris au titre du 4° et du 14° de l'article L. 6123-5 ;</p><p>13° L'acquisition ou l'aliénation des biens immobiliers ;</p><p>14° Le schéma pluriannuel de stratégie immobilière ;</p><p>15° Les actions en justice et transactions supérieures à un montant fixé par le règlement intérieur du conseil ;</p><p>16° Le schéma directeur des systèmes d'information ;</p><p>17° La désignation des commissaires aux comptes ;</p><p>18° L'octroi d'avances à des organismes ou sociétés ayant pour objet de contribuer à l'exécution des missions de l'établissement ;</p><p>19° La participation à un groupement d'intérêt public ou à toute autre forme de groupement public ou privé ;</p><p>20° Le règlement du conseil d'administration, les règlements intérieurs de la commission en charge de la certification professionnelle prévue à l'article L. 6113-6 et de la commission mentionnée à l'article L. 6123-7-1, et la charte déontologique applicable aux membres du conseil d'administration, des commissions mentionnées aux articles L. 6113-6 et L. 6123-7-1 et des commissions spécialisées mentionnées au 21° du présent I, ainsi qu'au personnel de l'établissement ;</p><p>21° La création de commissions spécialisées au sein de l'établissement et leurs règlements intérieurs.</p><p>II. - Le conseil d'administration est tenu informé :</p><p>1° Des travaux des commissions et des instances créées au sein de l'établissement ;</p><p>2° Des signalements de dysfonctionnements mentionnés au 12° de l'article L. 6123-5 ;</p><p>3° De la consolidation, de l'animation et de la publicité des travaux des observatoires prospectifs des métiers et des qualifications au titre du 13° de l'article L. 6123-5 ;</p><p>4° Des comptes rendus annuels d'exécution du projet d'établissement et de la convention triennale d'objectifs et de performance ;</p><p>5° Des conditions générales d'organisation et de fonctionnement de l'établissement, notamment les conditions générales d'emploi et de rémunération des personnels ;</p><p>6° Des emprunts, dont le terme ne peut être supérieur à douze mois, d'un montant inférieur au seuil mentionné au 11° du I ;</p><p>7° Du plan pluriannuel d'action achats et des marchés et autres contrats non couverts autres que ceux mentionnés au 12° du I ;</p><p>8° Des baux et locations d'immeubles ;</p><p>9° De l'état d'avancement du schéma pluriannuel de stratégie immobilière, du schéma directeur des systèmes d'information et du plan d'actions achats ;</p>"
+                                        "texte": "I. - Le conseil d'administration délibère sur : 1° La fixation d'un niveau maximal de prise en charge éligible à la péréquation inter-branche mentionnée au 1° de l' article L. 6123-5 ; 2° Le suivi et l'évaluation de la qualité des actions de formation mentionnés au 7° de l'article L. 6123-5, notamment sur le référentiel national prévu par l' article L. 6316-3 ; 3° Les recommandations mentionnées au 10° de l'article L. 6123-5 conformément aux dispositions de l' article L. 6123-10 ; 4° Les actions mises en œuvre en application du 11° de l'article L. 6123-5 ; 5° La reconnaissance d'instances de labellisation prévues par l' article L. 6316-2 , sur le fondement du référentiel national mentionné à l'article L. 6316-3 ; 6° Le rapport annuel d'activité destiné au Parlement et au ministre chargé de la formation professionnelle continue, conformément aux dispositions de l' article L. 6123-11 ; 7° La convention triennale d'objectifs et de performance conclue avec l'Etat en application de l'article L. 6123-11 ; 8° L'affectation des excédents constatés auprès des opérateurs de compétences, des fonds d'assurance-formation de non-salariés, de l'instance paritaire nationale mentionnée à l' article L. 6323-17-5-1 et des commissions paritaires interprofessionnelles régionales, dans le cadre d'une ou des sections financières mentionnées à l' article R. 6123-16 ; 9° Le budget initial de l'établissement et les budgets rectificatifs ; 10° Le bilan annuel, le compte de résultat, les principes de comptabilité analytique et les décisions relatives à la fixation, à l'affectation des résultats de l'exercice et à la constitution de réserves ; 11° La conclusion d'emprunts, dont le terme ne peut être supérieur à douze mois, à partir d'un seuil défini par le règlement du conseil ; 12° Les marchés et autres contrats qui comportent, de la part de l'établissement, un engagement financier supérieur à un seuil défini par le règlement intérieur du conseil, à l'exception du marché mentionné à l' article L. 6111-6 , ainsi que ceux qui sont passés au titre du 14° de l'article L. 6123-5 ; 13° L'acquisition ou l'aliénation des biens immobiliers ; 14° Le schéma pluriannuel de stratégie immobilière ; 15° Les actions en justice et transactions supérieures à un montant fixé par le règlement intérieur du conseil ; 16° Le schéma directeur des systèmes d'information ; 17° La désignation des commissaires aux comptes ; 18° L'octroi d'avances à des organismes ou sociétés ayant pour objet de contribuer à l'exécution des missions de l'établissement ; 19° La participation à un groupement d'intérêt public ou à toute autre forme de groupement public ou privé ; 20° Le règlement du conseil d'administration, les règlements intérieurs de la commission en charge de la certification professionnelle prévue à l'article L. 6113-6 et de la commission mentionnée à l' article L. 6123-7-1 , et la charte déontologique applicable aux membres du conseil d'administration, des commissions mentionnées aux articles L. 6113-6 et L. 6123-7-1 et des commissions spécialisées mentionnées au 21° du présent I, ainsi qu'au personnel de l'établissement ; 21° La création de commissions spécialisées au sein de l'établissement et leurs règlements intérieurs ; 22° Les orientations stratégiques du service de conseil en évolution professionnelle mentionné au 4° de l' article L. 6123-5 , fondées sur les recommandations formulées par la commission mentionnée à l'article L. 6123-7-1. II. - Le conseil d'administration est tenu informé : 1° Des travaux des commissions et des instances créées au sein de l'établissement ; 2° Des signalements de dysfonctionnements mentionnés au 12° de l'article L. 6123-5 ; 3° De la consolidation, de l'animation et de la publicité des travaux des observatoires prospectifs des métiers et des qualifications au titre du 13° de l'article L. 6123-5 ; 4° Des comptes rendus annuels d'exécution du projet d'établissement et de la convention triennale d'objectifs et de performance ; 5° Des conditions générales d'organisation et de fonctionnement de l'établissement, notamment les conditions générales d'emploi et de rémunération des personnels ; 6° Des emprunts, dont le terme ne peut être supérieur à douze mois, d'un montant inférieur au seuil mentionné au 11° du I ; 7° Du plan pluriannuel d'action achats et des marchés et autres contrats non couverts autres que ceux mentionnés au 12° du I ; 8° Des baux et locations d'immeubles ; 9° De l'état d'avancement du schéma pluriannuel de stratégie immobilière, du schéma directeur des systèmes d'information et du plan d'actions achats ; 10° Des décisions d'attribution du marché mentionné à l'article L. 6111-6 ; 11° Du bilan de la mise en œuvre du conseil en évolution professionnelle mentionné au 4° de l'article L. 6123-5.",
+                                        "texteHtml": "<p>I. - Le conseil d'administration délibère sur :</p><p>1° La fixation d'un niveau maximal de prise en charge éligible à la péréquation inter-branche mentionnée au 1° de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000021340266&dateTexte=&categorieLien=cid\">article L. 6123-5</a> ;</p><p>2° Le suivi et l'évaluation de la qualité des actions de formation mentionnés au 7° de l'article L. 6123-5, notamment sur le référentiel national prévu par l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037371633&dateTexte=&categorieLien=cid\">article L. 6316-3</a> ;</p><p>3° Les recommandations mentionnées au 10° de l'article L. 6123-5 conformément aux dispositions de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374843&dateTexte=&categorieLien=cid\">article L. 6123-10</a> ;</p><p>4° Les actions mises en œuvre en application du 11° de l'article L. 6123-5 ;</p><p>5° La reconnaissance d'instances de labellisation prévues par l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037371631&dateTexte=&categorieLien=cid\">article L. 6316-2</a>, sur le fondement du référentiel national mentionné à l'article L. 6316-3 ;</p><p>6° Le rapport annuel d'activité destiné au Parlement et au ministre chargé de la formation professionnelle continue, conformément aux dispositions de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374845&dateTexte=&categorieLien=cid\">article L. 6123-11</a> ;</p><p>7° La convention triennale d'objectifs et de performance conclue avec l'Etat en application de l'article L. 6123-11 ;</p><p>8° L'affectation des excédents constatés auprès des opérateurs de compétences, des fonds d'assurance-formation de non-salariés, de l'instance paritaire nationale mentionnée à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000052436257&dateTexte=&categorieLien=cid\">article L. 6323-17-5-1</a> et des commissions paritaires interprofessionnelles régionales, dans le cadre d'une ou des sections financières mentionnées à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000038036466&dateTexte=&categorieLien=cid\">article R. 6123-16</a> ;</p><p>9° Le budget initial de l'établissement et les budgets rectificatifs ;</p><p>10° Le bilan annuel, le compte de résultat, les principes de comptabilité analytique et les décisions relatives à la fixation, à l'affectation des résultats de l'exercice et à la constitution de réserves ;</p><p>11° La conclusion d'emprunts, dont le terme ne peut être supérieur à douze mois, à partir d'un seuil défini par le règlement du conseil ;</p><p>12° Les marchés et autres contrats qui comportent, de la part de l'établissement, un engagement financier supérieur à un seuil défini par le règlement intérieur du conseil, à l'exception du marché mentionné à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000028688789&dateTexte=&categorieLien=cid\">article L. 6111-6</a>, ainsi que ceux qui sont passés au titre du 14° de l'article L. 6123-5 ;</p><p>13° L'acquisition ou l'aliénation des biens immobiliers ;</p><p>14° Le schéma pluriannuel de stratégie immobilière ;</p><p>15° Les actions en justice et transactions supérieures à un montant fixé par le règlement intérieur du conseil ;</p><p>16° Le schéma directeur des systèmes d'information ;</p><p>17° La désignation des commissaires aux comptes ;</p><p>18° L'octroi d'avances à des organismes ou sociétés ayant pour objet de contribuer à l'exécution des missions de l'établissement ;</p><p>19° La participation à un groupement d'intérêt public ou à toute autre forme de groupement public ou privé ;</p><p>20° Le règlement du conseil d'administration, les règlements intérieurs de la commission en charge de la certification professionnelle prévue à l'article L. 6113-6 et de la commission mentionnée à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000052436125&dateTexte=&categorieLien=cid\">article L. 6123-7-1</a>, et la charte déontologique applicable aux membres du conseil d'administration, des commissions mentionnées aux articles L. 6113-6 et L. 6123-7-1 et des commissions spécialisées mentionnées au 21° du présent I, ainsi qu'au personnel de l'établissement ;</p><p>21° La création de commissions spécialisées au sein de l'établissement et leurs règlements intérieurs ;</p><p>22° Les orientations stratégiques du service de conseil en évolution professionnelle mentionné au 4° de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000021340266&dateTexte=&categorieLien=cid\">article L. 6123-5</a>, fondées sur les recommandations formulées par la commission mentionnée à l'article L. 6123-7-1.</p><p>II. - Le conseil d'administration est tenu informé :</p><p>1° Des travaux des commissions et des instances créées au sein de l'établissement ;</p><p>2° Des signalements de dysfonctionnements mentionnés au 12° de l'article L. 6123-5 ;</p><p>3° De la consolidation, de l'animation et de la publicité des travaux des observatoires prospectifs des métiers et des qualifications au titre du 13° de l'article L. 6123-5 ;</p><p>4° Des comptes rendus annuels d'exécution du projet d'établissement et de la convention triennale d'objectifs et de performance ;</p><p>5° Des conditions générales d'organisation et de fonctionnement de l'établissement, notamment les conditions générales d'emploi et de rémunération des personnels ;</p><p>6° Des emprunts, dont le terme ne peut être supérieur à douze mois, d'un montant inférieur au seuil mentionné au 11° du I ;</p><p>7° Du plan pluriannuel d'action achats et des marchés et autres contrats non couverts autres que ceux mentionnés au 12° du I ;</p><p>8° Des baux et locations d'immeubles ;</p><p>9° De l'état d'avancement du schéma pluriannuel de stratégie immobilière, du schéma directeur des systèmes d'information et du plan d'actions achats ;</p><p>10° Des décisions d'attribution du marché mentionné à l'article L. 6111-6 ;</p><p>11° Du bilan de la mise en œuvre du conseil en évolution professionnelle mentionné au 4° de l'article L. 6123-5.</p>"
                                       },
                                       "type": "article"
                                     },
@@ -590630,41 +590666,50 @@
                                           },
                                           {
                                             "id": "LEGIARTI000044970053",
-                                            "etat": "VIGUEUR",
+                                            "etat": "MODIFIE",
                                             "version": "2.0",
                                             "dateDebut": 1640995200000,
+                                            "dateFin": 1796256000000,
+                                            "numero": null,
+                                            "ordre": null
+                                          },
+                                          {
+                                            "id": "LEGIARTI000055176689",
+                                            "etat": "VIGUEUR",
+                                            "version": "3.0",
+                                            "dateDebut": 1796256000000,
                                             "dateFin": 32472144000000,
                                             "numero": null,
                                             "ordre": null
                                           }
                                         ],
                                         "cid": "LEGIARTI000038036247",
-                                        "dateDebut": 1640995200000,
+                                        "dateDebut": 1796256000000,
                                         "dateDebutExtension": 32472144000000,
                                         "dateFin": 32472144000000,
                                         "dateFinExtension": 32472144000000,
                                         "etat": "VIGUEUR",
-                                        "id": "LEGIARTI000044970053",
+                                        "id": "LEGIARTI000055176689",
                                         "intOrdre": 1073741823,
                                         "lienModifications": [
                                           {
-                                            "textCid": "JORFTEXT000044791977",
-                                            "textTitle": "Décret n°2021-1916 du 30 décembre 2021 - art. 1",
+                                            "textCid": "JORFTEXT000055175139",
+                                            "textTitle": "Décret n°2026-1110 du 30 novembre 2026 - art. 1",
                                             "linkType": "MODIFIE",
                                             "linkOrientation": "cible",
                                             "articleNum": "1",
-                                            "articleId": "LEGIARTI000044946057",
+                                            "articleId": "LEGIARTI000055176039",
                                             "natureText": "DECRET",
-                                            "datePubliTexte": "2021-12-31",
-                                            "dateSignaTexte": "2021-12-30",
-                                            "dateDebutCible": "2022-01-01"
+                                            "datePubliTexte": "2026-12-02",
+                                            "dateSignaTexte": "2026-11-30",
+                                            "dateDebutCible": "2026-12-03"
                                           }
                                         ],
                                         "nota": "",
                                         "notaHtml": "",
                                         "num": "R6123-13",
-                                        "texte": "Le directeur général : 1° Prépare, signe conjointement avec le président du conseil administration et exécute la convention triennale d'objectifs et de performance prévue à l'article L. 6123-11 ; 2° Prépare les délibérations du conseil d'administration et en assure l'exécution ; 3° Prépare et exécute le budget de l'établissement ; 4° Exécute les recettes et les dépenses, dans les conditions prévues au règlement intérieur ; 5° A autorité sur l'ensemble des personnels de l'établissement et en assure la gestion. A ce titre, il recrute, nomme et gère le personnel ; 6° Préside les instances de dialogue social de l'établissement ; 7° Négocie et conclut les conventions et marchés se rapportant aux missions de l'établissement dans les limites fixées, le cas échéant, par le conseil d'administration ; 8° Représente l'établissement en justice et dans les actes de la vie civile dans les conditions prévues le cas échéant par le conseil d'administration ; 9° Etablit le rapport annuel d'activité au Parlement et au ministre chargé de la formation professionnelle ; 10° Assure la publication de la liste actualisée des certifications professionnelles enregistrées au répertoire national des certifications professionnelles au titre de la procédure prévue au II de l'article L. 6113-5 ainsi que des certifications et habilitations recensées dans le répertoire spécifique au titre de la procédure prévue à l'article L. 6113-6 ; 11° (Abrogé) ; 12° Rend compte de sa gestion au conseil d'administration et au ministre chargé de la formation professionnelle. Il rend également compte de sa gestion devant le Parlement en application de l'article L. 6123-8 . Il peut déléguer sa signature aux personnels placés sous son autorité.",
-                                        "texteHtml": "<p>Le directeur général : </p><p>1° Prépare, signe conjointement avec le président du conseil administration et exécute la convention triennale d'objectifs et de performance prévue à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374845&dateTexte=&categorieLien=cid\">L. 6123-11 </a>; </p><p>2° Prépare les délibérations du conseil d'administration et en assure l'exécution ; </p><p>3° Prépare et exécute le budget de l'établissement ; </p><p>4° Exécute les recettes et les dépenses, dans les conditions prévues au règlement intérieur ; </p><p>5° A autorité sur l'ensemble des personnels de l'établissement et en assure la gestion. A ce titre, il recrute, nomme et gère le personnel ; </p><p>6° Préside les instances de dialogue social de l'établissement ; </p><p>7° Négocie et conclut les conventions et marchés se rapportant aux missions de l'établissement dans les limites fixées, le cas échéant, par le conseil d'administration ; </p><p>8° Représente l'établissement en justice et dans les actes de la vie civile dans les conditions prévues le cas échéant par le conseil d'administration ; </p><p>9° Etablit le rapport annuel d'activité au Parlement et au ministre chargé de la formation professionnelle ; </p><p>10° Assure la publication de la liste actualisée des certifications professionnelles enregistrées au répertoire national des certifications professionnelles au titre de la procédure prévue au II de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374034&dateTexte=&categorieLien=cid\">L. 6113-5 </a>ainsi que des certifications et habilitations recensées dans le répertoire spécifique au titre de la procédure prévue à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374036&dateTexte=&categorieLien=cid\">L. 6113-6</a> ; </p><p>11° (Abrogé) ; </p><p>12° Rend compte de sa gestion au conseil d'administration et au ministre chargé de la formation professionnelle. Il rend également compte de sa gestion devant le Parlement en application de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374839&dateTexte=&categorieLien=cid\">L. 6123-8</a>. </p><p>Il peut déléguer sa signature aux personnels placés sous son autorité.</p>"
+                                        "texte": "Le directeur général : 1° Prépare, signe conjointement avec le président du conseil administration et exécute la convention triennale d'objectifs et de performance prévue à l' article L. 6123-11 ; 2° Prépare les délibérations du conseil d'administration et en assure l'exécution ; 3° Prépare et exécute le budget de l'établissement ; 4° Exécute les recettes et les dépenses, dans les conditions prévues au règlement intérieur ; 5° A autorité sur l'ensemble des personnels de l'établissement et en assure la gestion. A ce titre, il recrute, nomme et gère le personnel ; 6° Préside les instances de dialogue social de l'établissement ; 7° Négocie et conclut les conventions et marchés se rapportant aux missions de l'établissement dans les limites fixées, le cas échéant, par le conseil d'administration. Dans le respect des orientations stratégiques arrêtées par le conseil d'administration en application du 22° du I de l' article R. 6123-8 , il conduit la procédure de passation du marché public mentionné à l' article L. 6111-6 et conclut ce marché ; 8° Représente l'établissement en justice et dans les actes de la vie civile dans les conditions prévues le cas échéant par le conseil d'administration ; 9° Etablit le rapport annuel d'activité au Parlement et au ministre chargé de la formation professionnelle ; 10° Assure la publication de la liste actualisée des certifications professionnelles enregistrées au répertoire national des certifications professionnelles au titre de la procédure prévue au II de l' article L. 6113-5 ainsi que des certifications et habilitations recensées dans le répertoire spécifique au titre de la procédure prévue à l' article L. 6113-6 ; 11° (Abrogé) ; 12° Rend compte de sa gestion au conseil d'administration et au ministre chargé de la formation professionnelle. Il rend également compte de sa gestion devant le Parlement en application de l' article L. 6123-8 ; 13° Informe la commission chargée du conseil en évolution professionnelle prévue à l' article L. 6123-7-1 des conditions de mise en œuvre, du suivi et de l'évaluation du conseil en évolution professionnelle délivré par les opérateurs sélectionnés par France compétences mentionnés à l' article L. 6111-6 . Il peut déléguer sa signature aux personnels placés sous son autorité. Lorsqu'il se trouve dans une situation de conflit d'intérêts au titre d'une attribution mentionnée au présent article, le directeur général en informe sans délai le président du conseil d'administration. Le directeur général est alors suppléé par un directeur général adjoint ou, à défaut, par un agent exerçant des fonctions de direction au sein de l'établissement.",
+                                        "texteHtml": "<p>Le directeur général :</p><p>1° Prépare, signe conjointement avec le président du conseil administration et exécute la convention triennale d'objectifs et de performance prévue à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374845&dateTexte=&categorieLien=cid\">article L. 6123-11</a> ;</p><p>2° Prépare les délibérations du conseil d'administration et en assure l'exécution ;</p><p>3° Prépare et exécute le budget de l'établissement ;</p><p>4° Exécute les recettes et les dépenses, dans les conditions prévues au règlement intérieur ;</p><p>5° A autorité sur l'ensemble des personnels de l'établissement et en assure la gestion. A ce titre, il recrute, nomme et gère le personnel ;</p><p>6° Préside les instances de dialogue social de l'établissement ;</p><p>7° Négocie et conclut les conventions et marchés se rapportant aux missions de l'établissement dans les limites fixées, le cas échéant, par le conseil d'administration. Dans le respect des orientations stratégiques arrêtées par le conseil d'administration en application du 22° du I de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000055176704&dateTexte=&categorieLien=id\" title=\"Code du travail - art. R6123-8 (V)\">article R. 6123-8</a>, il conduit la procédure de passation du marché public mentionné à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000028688789&dateTexte=&categorieLien=cid\">article L. 6111-6</a> et conclut ce marché ;</p><p>8° Représente l'établissement en justice et dans les actes de la vie civile dans les conditions prévues le cas échéant par le conseil d'administration ;</p><p>9° Etablit le rapport annuel d'activité au Parlement et au ministre chargé de la formation professionnelle ;</p><p>10° Assure la publication de la liste actualisée des certifications professionnelles enregistrées au répertoire national des certifications professionnelles au titre de la procédure prévue au II de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374034&dateTexte=&categorieLien=cid\">article L. 6113-5</a> ainsi que des certifications et habilitations recensées dans le répertoire spécifique au titre de la procédure prévue à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374036&dateTexte=&categorieLien=cid\">article L. 6113-6</a> ;</p><p>11° (Abrogé) ;</p><p>12° Rend compte de sa gestion au conseil d'administration et au ministre chargé de la formation professionnelle. Il rend également compte de sa gestion devant le Parlement en application de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037374839&dateTexte=&categorieLien=cid\">article L. 6123-8</a> ;</p><p>13° Informe la commission chargée du conseil en évolution professionnelle prévue à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000052436125&dateTexte=&categorieLien=cid\">article L. 6123-7-1</a> des conditions de mise en œuvre, du suivi et de l'évaluation du conseil en évolution professionnelle délivré par les opérateurs sélectionnés par France compétences mentionnés à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000028688789&dateTexte=&categorieLien=cid\">article L. 6111-6</a>.</p><p>Il peut déléguer sa signature aux personnels placés sous son autorité.</p><p>Lorsqu'il se trouve dans une situation de conflit d'intérêts au titre d'une attribution mentionnée au présent article, le directeur général en informe sans délai le président du conseil d'administration.</p><p>Le directeur général est alors suppléé par un directeur général adjoint ou, à défaut, par un agent exerçant des fonctions de direction au sein de l'établissement.</p>"
                                       },
                                       "type": "article"
                                     }
@@ -590733,6 +590778,320 @@
                                         "texteHtml": "<p>Un médiateur est chargé au sein de France compétences d'instruire les réclamations individuelles des usagers relatives au conseil en évolution professionnelle mentionné au 4° de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000021340266&dateTexte=&categorieLien=cid\">L. 6123-5 </a>et aux projets de transition professionnelle mentionnés à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000037368929&dateTexte=&categorieLien=cid\">L. 6323-17-6</a>.</p><p>Il établit un rapport annuel dans lequel il formule les propositions qui lui paraissent de nature à améliorer le fonctionnement de France compétences, de l'instance paritaire nationale mentionnée à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000052436257&dateTexte=&categorieLien=cid\">article L. 6323-17-5-1</a> et le service rendu aux usagers. Ce rapport est transmis au conseil d'administration de France compétences, de l'instance paritaire nationale, au ministre chargé de la formation professionnelle et au Défenseur des droits.</p><p>La saisine du Défenseur des droits, dans son champ de compétences, met fin à la procédure de réclamation introduite auprès du médiateur.</p>"
                                       },
                                       "type": "article"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "data": {
+                                    "cid": "LEGISCTA000055176076",
+                                    "etat": "VIGUEUR",
+                                    "id": "LEGISCTA000055176076",
+                                    "intOrdre": 2080374783,
+                                    "title": "Paragraphe 5 : Commission chargée du conseil en évolution professionnelle",
+                                    "dateDebut": "2026-12-03",
+                                    "dateFin": "2999-01-01"
+                                  },
+                                  "type": "section",
+                                  "children": [
+                                    {
+                                      "data": {
+                                        "cid": "LEGISCTA000055176078",
+                                        "etat": "VIGUEUR",
+                                        "id": "LEGISCTA000055176078",
+                                        "intOrdre": 1073741823,
+                                        "title": "Sous-Paragraphe 1 : Composition",
+                                        "dateDebut": "2026-12-03",
+                                        "dateFin": "2999-01-01"
+                                      },
+                                      "type": "section",
+                                      "children": [
+                                        {
+                                          "data": {
+                                            "articleVersions": [
+                                              {
+                                                "id": "LEGIARTI000055176080",
+                                                "etat": "VIGUEUR",
+                                                "version": "1.0",
+                                                "dateDebut": 1796256000000,
+                                                "dateFin": 32472144000000,
+                                                "numero": null,
+                                                "ordre": null
+                                              }
+                                            ],
+                                            "cid": "LEGIARTI000055176080",
+                                            "dateDebut": 1796256000000,
+                                            "dateDebutExtension": 32472144000000,
+                                            "dateFin": 32472144000000,
+                                            "dateFinExtension": 32472144000000,
+                                            "etat": "VIGUEUR",
+                                            "id": "LEGIARTI000055176080",
+                                            "intOrdre": 1073741823,
+                                            "lienModifications": [
+                                              {
+                                                "textCid": "JORFTEXT000055175139",
+                                                "textTitle": "Décret n°2026-1110 du 30 novembre 2026 - art. 1",
+                                                "linkType": "CREE",
+                                                "linkOrientation": "cible",
+                                                "articleNum": "1",
+                                                "articleId": "LEGIARTI000055176039",
+                                                "natureText": "DECRET",
+                                                "datePubliTexte": "2026-12-02",
+                                                "dateSignaTexte": "2026-11-30",
+                                                "dateDebutCible": "2026-12-03"
+                                              }
+                                            ],
+                                            "nota": "",
+                                            "notaHtml": "",
+                                            "num": "R6123-14-1",
+                                            "texte": "La commission chargée du conseil en évolution professionnelle prévue à l' article L. 6123-7-1 est composée des membres suivants, nommés pour une durée de trois ans par arrêté du ministre chargé de la formation professionnelle : 1° Trois représentants de l'Etat ; 2° Un représentant de chaque organisation syndicale de salariés représentative au niveau national et interprofessionnel, sur proposition de leur organisation respective ; 3° Un représentant de chaque organisation professionnelle d'employeurs représentative au niveau national et interprofessionnel, sur proposition de leur organisation respective ; 4° Deux représentants des conseils régionaux et des assemblées délibérantes ultramarines exerçant les compétences dévolues aux conseils régionaux en matière de formation professionnelle, sur proposition de l'association Régions de France. Pour chaque membre titulaire, un membre suppléant est nommé dans les mêmes conditions. Un membre suppléant ne peut siéger qu'en l'absence du membre titulaire qu'il remplace. L'arrêté mentionné au premier alinéa désigne, parmi les représentants de l'Etat, le président de la commission. Lorsque le président ne peut prendre part à l'examen d'un point inscrit à l'ordre du jour, la séance est présidée, pour l'examen de ce point, par un membre désigné par la commission selon les conditions fixées par son règlement intérieur. La commission peut associer à ses travaux, à titre consultatif, toute personne ou tout organisme reconnu pour son expertise dans les domaines de l'orientation, de l'emploi, de la formation professionnelle, de la santé au travail ou de la qualité de vie au travail. Lorsqu'un membre de la commission quitte ses fonctions avant le terme de son mandat, son successeur est nommé, dans les mêmes conditions, pour la durée du mandat restant à courir.",
+                                            "texteHtml": "<p align=\"left\">La commission chargée du conseil en évolution professionnelle prévue à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000052436125&dateTexte=&categorieLien=cid\">article L. 6123-7-1</a> est composée des membres suivants, nommés pour une durée de trois ans par arrêté du ministre chargé de la formation professionnelle :</p><p align=\"left\">1° Trois représentants de l'Etat ;</p><p align=\"left\">2° Un représentant de chaque organisation syndicale de salariés représentative au niveau national et interprofessionnel, sur proposition de leur organisation respective ;</p><p align=\"left\">3° Un représentant de chaque organisation professionnelle d'employeurs représentative au niveau national et interprofessionnel, sur proposition de leur organisation respective ;</p><p align=\"left\">4° Deux représentants des conseils régionaux et des assemblées délibérantes ultramarines exerçant les compétences dévolues aux conseils régionaux en matière de formation professionnelle, sur proposition de l'association Régions de France.</p><p align=\"left\">Pour chaque membre titulaire, un membre suppléant est nommé dans les mêmes conditions. Un membre suppléant ne peut siéger qu'en l'absence du membre titulaire qu'il remplace.</p><p align=\"left\">L'arrêté mentionné au premier alinéa désigne, parmi les représentants de l'Etat, le président de la commission.</p><p align=\"left\">Lorsque le président ne peut prendre part à l'examen d'un point inscrit à l'ordre du jour, la séance est présidée, pour l'examen de ce point, par un membre désigné par la commission selon les conditions fixées par son règlement intérieur.</p><p align=\"left\">La commission peut associer à ses travaux, à titre consultatif, toute personne ou tout organisme reconnu pour son expertise dans les domaines de l'orientation, de l'emploi, de la formation professionnelle, de la santé au travail ou de la qualité de vie au travail.</p><p align=\"left\">Lorsqu'un membre de la commission quitte ses fonctions avant le terme de son mandat, son successeur est nommé, dans les mêmes conditions, pour la durée du mandat restant à courir.</p>"
+                                          },
+                                          "type": "article"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "data": {
+                                        "cid": "LEGISCTA000055176082",
+                                        "etat": "VIGUEUR",
+                                        "id": "LEGISCTA000055176082",
+                                        "intOrdre": 1610612735,
+                                        "title": "Sous-Paragraphe 2 : Missions",
+                                        "dateDebut": "2026-12-03",
+                                        "dateFin": "2999-01-01"
+                                      },
+                                      "type": "section",
+                                      "children": [
+                                        {
+                                          "data": {
+                                            "articleVersions": [
+                                              {
+                                                "id": "LEGIARTI000055176084",
+                                                "etat": "VIGUEUR",
+                                                "version": "1.0",
+                                                "dateDebut": 1796256000000,
+                                                "dateFin": 32472144000000,
+                                                "numero": null,
+                                                "ordre": null
+                                              }
+                                            ],
+                                            "cid": "LEGIARTI000055176084",
+                                            "dateDebut": 1796256000000,
+                                            "dateDebutExtension": 32472144000000,
+                                            "dateFin": 32472144000000,
+                                            "dateFinExtension": 32472144000000,
+                                            "etat": "VIGUEUR",
+                                            "id": "LEGIARTI000055176084",
+                                            "intOrdre": 1073741823,
+                                            "lienModifications": [
+                                              {
+                                                "textCid": "JORFTEXT000055175139",
+                                                "textTitle": "Décret n°2026-1110 du 30 novembre 2026 - art. 1",
+                                                "linkType": "CREE",
+                                                "linkOrientation": "cible",
+                                                "articleNum": "1",
+                                                "articleId": "LEGIARTI000055176039",
+                                                "natureText": "DECRET",
+                                                "datePubliTexte": "2026-12-02",
+                                                "dateSignaTexte": "2026-11-30",
+                                                "dateDebutCible": "2026-12-03"
+                                              }
+                                            ],
+                                            "nota": "",
+                                            "notaHtml": "",
+                                            "num": "R6123-14-2",
+                                            "texte": "La commission formule des recommandations relatives : 1° Aux orientations à retenir en matière de conseil en évolution professionnelle, notamment pour la définition de l'offre de service des opérateurs régionaux mentionnés à l' article L. 6111-6 ; 2° Aux modalités de suivi et d'évaluation du conseil en évolution professionnelle délivré par ces opérateurs ; 3° A toute autre question relative au conseil en évolution professionnelle relevant de la compétence du conseil d'administration de France compétences.",
+                                            "texteHtml": "<p align=\"left\">La commission formule des recommandations relatives :</p><p align=\"left\">1° Aux orientations à retenir en matière de conseil en évolution professionnelle, notamment pour la définition de l'offre de service des opérateurs régionaux mentionnés à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000028688789&dateTexte=&categorieLien=cid\">article L. 6111-6</a> ;</p><p align=\"left\">2° Aux modalités de suivi et d'évaluation du conseil en évolution professionnelle délivré par ces opérateurs ;</p><p align=\"left\">3° A toute autre question relative au conseil en évolution professionnelle relevant de la compétence du conseil d'administration de France compétences.</p>"
+                                          },
+                                          "type": "article"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "data": {
+                                        "cid": "LEGISCTA000055176086",
+                                        "etat": "VIGUEUR",
+                                        "id": "LEGISCTA000055176086",
+                                        "intOrdre": 1879048191,
+                                        "title": "Sous-Paragraphe 3 : Organisation et fonctionnement",
+                                        "dateDebut": "2026-12-03",
+                                        "dateFin": "2999-01-01"
+                                      },
+                                      "type": "section",
+                                      "children": [
+                                        {
+                                          "data": {
+                                            "articleVersions": [
+                                              {
+                                                "id": "LEGIARTI000055176088",
+                                                "etat": "VIGUEUR",
+                                                "version": "1.0",
+                                                "dateDebut": 1796256000000,
+                                                "dateFin": 32472144000000,
+                                                "numero": null,
+                                                "ordre": null
+                                              }
+                                            ],
+                                            "cid": "LEGIARTI000055176088",
+                                            "dateDebut": 1796256000000,
+                                            "dateDebutExtension": 32472144000000,
+                                            "dateFin": 32472144000000,
+                                            "dateFinExtension": 32472144000000,
+                                            "etat": "VIGUEUR",
+                                            "id": "LEGIARTI000055176088",
+                                            "intOrdre": 1073741823,
+                                            "lienModifications": [
+                                              {
+                                                "textCid": "JORFTEXT000055175139",
+                                                "textTitle": "Décret n°2026-1110 du 30 novembre 2026 - art. 1",
+                                                "linkType": "CREE",
+                                                "linkOrientation": "cible",
+                                                "articleNum": "1",
+                                                "articleId": "LEGIARTI000055176039",
+                                                "natureText": "DECRET",
+                                                "datePubliTexte": "2026-12-02",
+                                                "dateSignaTexte": "2026-11-30",
+                                                "dateDebutCible": "2026-12-03"
+                                              }
+                                            ],
+                                            "nota": "",
+                                            "notaHtml": "",
+                                            "num": "R6123-14-3",
+                                            "texte": "La commission chargée du conseil en évolution professionnelle se réunit au moins une fois par an, sur convocation de son président, qui fixe l'ordre du jour de chaque séance. Elle peut être saisie par le président du conseil d'administration, par le directeur général ou par au moins deux tiers de ses membres. Toute question dont elle est saisie est inscrite à l'ordre du jour d'une séance dans les conditions fixées dans son règlement intérieur. La commission est animée conjointement par les services de France compétences et de l'instance paritaire nationale mentionnée à l' article L. 6323-17-5-1 .",
+                                            "texteHtml": "<p align=\"left\">La commission chargée du conseil en évolution professionnelle se réunit au moins une fois par an, sur convocation de son président, qui fixe l'ordre du jour de chaque séance.</p><p align=\"left\">Elle peut être saisie par le président du conseil d'administration, par le directeur général ou par au moins deux tiers de ses membres. Toute question dont elle est saisie est inscrite à l'ordre du jour d'une séance dans les conditions fixées dans son règlement intérieur.</p><p align=\"left\">La commission est animée conjointement par les services de France compétences et de l'instance paritaire nationale mentionnée à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000052436257&dateTexte=&categorieLien=cid\">article L. 6323-17-5-1</a>.</p>"
+                                          },
+                                          "type": "article"
+                                        },
+                                        {
+                                          "data": {
+                                            "articleVersions": [
+                                              {
+                                                "id": "LEGIARTI000055176090",
+                                                "etat": "VIGUEUR",
+                                                "version": "1.0",
+                                                "dateDebut": 1796256000000,
+                                                "dateFin": 32472144000000,
+                                                "numero": null,
+                                                "ordre": null
+                                              }
+                                            ],
+                                            "cid": "LEGIARTI000055176090",
+                                            "dateDebut": 1796256000000,
+                                            "dateDebutExtension": 32472144000000,
+                                            "dateFin": 32472144000000,
+                                            "dateFinExtension": 32472144000000,
+                                            "etat": "VIGUEUR",
+                                            "id": "LEGIARTI000055176090",
+                                            "intOrdre": 1610612735,
+                                            "lienModifications": [
+                                              {
+                                                "textCid": "JORFTEXT000055175139",
+                                                "textTitle": "Décret n°2026-1110 du 30 novembre 2026 - art. 1",
+                                                "linkType": "CREE",
+                                                "linkOrientation": "cible",
+                                                "articleNum": "1",
+                                                "articleId": "LEGIARTI000055176039",
+                                                "natureText": "DECRET",
+                                                "datePubliTexte": "2026-12-02",
+                                                "dateSignaTexte": "2026-11-30",
+                                                "dateDebutCible": "2026-12-03"
+                                              }
+                                            ],
+                                            "nota": "",
+                                            "notaHtml": "",
+                                            "num": "R6123-14-4",
+                                            "texte": "Les recommandations de la commission sont adoptées à la majorité simple des voix exprimées. Chaque membre dispose d'une voix. Le président a voix prépondérante en cas de partage égal des voix. Le quorum est atteint lorsque la moitié au moins des membres composant la commission sont présents ou représentés. Lorsque le quorum n'est pas atteint, la commission est à nouveau convoquée sur le même ordre du jour. Elle délibère alors valablement sans condition de quorum.",
+                                            "texteHtml": "<p align=\"left\">Les recommandations de la commission sont adoptées à la majorité simple des voix exprimées. Chaque membre dispose d'une voix. Le président a voix prépondérante en cas de partage égal des voix.</p><p align=\"left\">Le quorum est atteint lorsque la moitié au moins des membres composant la commission sont présents ou représentés.</p><p align=\"left\">Lorsque le quorum n'est pas atteint, la commission est à nouveau convoquée sur le même ordre du jour. Elle délibère alors valablement sans condition de quorum.</p>"
+                                          },
+                                          "type": "article"
+                                        },
+                                        {
+                                          "data": {
+                                            "articleVersions": [
+                                              {
+                                                "id": "LEGIARTI000055176092",
+                                                "etat": "VIGUEUR",
+                                                "version": "1.0",
+                                                "dateDebut": 1796256000000,
+                                                "dateFin": 32472144000000,
+                                                "numero": null,
+                                                "ordre": null
+                                              }
+                                            ],
+                                            "cid": "LEGIARTI000055176092",
+                                            "dateDebut": 1796256000000,
+                                            "dateDebutExtension": 32472144000000,
+                                            "dateFin": 32472144000000,
+                                            "dateFinExtension": 32472144000000,
+                                            "etat": "VIGUEUR",
+                                            "id": "LEGIARTI000055176092",
+                                            "intOrdre": 1879048191,
+                                            "lienModifications": [
+                                              {
+                                                "textCid": "JORFTEXT000055175139",
+                                                "textTitle": "Décret n°2026-1110 du 30 novembre 2026 - art. 1",
+                                                "linkType": "CREE",
+                                                "linkOrientation": "cible",
+                                                "articleNum": "1",
+                                                "articleId": "LEGIARTI000055176039",
+                                                "natureText": "DECRET",
+                                                "datePubliTexte": "2026-12-02",
+                                                "dateSignaTexte": "2026-11-30",
+                                                "dateDebutCible": "2026-12-03"
+                                              }
+                                            ],
+                                            "nota": "",
+                                            "notaHtml": "",
+                                            "num": "R6123-14-5",
+                                            "texte": "Lorsqu'un membre empêché n'est pas remplacé par son suppléant, il peut donner mandat à un autre membre ayant voix délibérative. Nul ne peut détenir plus d'un mandat. Le mandat n'est valable que pour la séance pour laquelle il a été donné.",
+                                            "texteHtml": "<p align=\"left\">Lorsqu'un membre empêché n'est pas remplacé par son suppléant, il peut donner mandat à un autre membre ayant voix délibérative. Nul ne peut détenir plus d'un mandat. Le mandat n'est valable que pour la séance pour laquelle il a été donné.</p>"
+                                          },
+                                          "type": "article"
+                                        },
+                                        {
+                                          "data": {
+                                            "articleVersions": [
+                                              {
+                                                "id": "LEGIARTI000055176094",
+                                                "etat": "VIGUEUR",
+                                                "version": "1.0",
+                                                "dateDebut": 1796256000000,
+                                                "dateFin": 32472144000000,
+                                                "numero": null,
+                                                "ordre": null
+                                              }
+                                            ],
+                                            "cid": "LEGIARTI000055176094",
+                                            "dateDebut": 1796256000000,
+                                            "dateDebutExtension": 32472144000000,
+                                            "dateFin": 32472144000000,
+                                            "dateFinExtension": 32472144000000,
+                                            "etat": "VIGUEUR",
+                                            "id": "LEGIARTI000055176094",
+                                            "intOrdre": 2013265919,
+                                            "lienModifications": [
+                                              {
+                                                "textCid": "JORFTEXT000055175139",
+                                                "textTitle": "Décret n°2026-1110 du 30 novembre 2026 - art. 1",
+                                                "linkType": "CREE",
+                                                "linkOrientation": "cible",
+                                                "articleNum": "1",
+                                                "articleId": "LEGIARTI000055176039",
+                                                "natureText": "DECRET",
+                                                "datePubliTexte": "2026-12-02",
+                                                "dateSignaTexte": "2026-11-30",
+                                                "dateDebutCible": "2026-12-03"
+                                              }
+                                            ],
+                                            "nota": "",
+                                            "notaHtml": "",
+                                            "num": "R6123-14-6",
+                                            "texte": "Le règlement intérieur de la commission précise, notamment, les modalités de saisine, les délais d'examen, les règles de prévention des conflits d'intérêts applicables aux membres et aux personnes associées aux travaux, ainsi que les modalités d'organisation de ses travaux, de préparation des séances et de diffusion des convocations, documents de travail et comptes rendus. Le règlement intérieur est approuvé par le conseil d'administration de France compétences.",
+                                            "texteHtml": "<p align=\"left\">Le règlement intérieur de la commission précise, notamment, les modalités de saisine, les délais d'examen, les règles de prévention des conflits d'intérêts applicables aux membres et aux personnes associées aux travaux, ainsi que les modalités d'organisation de ses travaux, de préparation des séances et de diffusion des convocations, documents de travail et comptes rendus.</p><p align=\"left\">Le règlement intérieur est approuvé par le conseil d'administration de France compétences.</p>"
+                                          },
+                                          "type": "article"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
